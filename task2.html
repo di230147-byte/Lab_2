@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Conference Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #ffffff;
+    }
+    h2 {
+      text-align: center;
+    }
+    form {
+      width: 60%;
+      margin: 0 auto;
+      border: 1px solid #ccc;
+      padding: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Conference Registration Form</h2>
+
+  <form>
+    <label>Full Name:</label>
+    <input type="text" name="fullname" placeholder="Enter your full name" required>
+
+    <label>Email Address:</label>
+    <input type="email" name="email" placeholder="Enter your email address" required>
+
+    <label>Age:</label>
+    <input type="number" name="age" min="18" max="99" value="18" required>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+
+    <label>Country of Residence:</label>
+    <select name="country">
+      <option>Malaysia</option>
+      <option>Singapore</option>
+      <option>Indonesia</option>
+      <option>Thailand</option>
+      <option>Other</option>
+    </select>
+
+    <label>Areas of Interest:</label>
+    <input type="checkbox" name="interest" value="Software Development"> Software Development<br>
+    <input type="checkbox" name="interest" value="Data Science"> Data Science<br>
+    <input type="checkbox" name="interest" value="Cybersecurity"> Cybersecurity<br>
+    <input type="checkbox" name="interest" value="Artificial Intelligence"> Artificial Intelligence
+
+    <label>Experience Level:</label>
+    <input type="radio" name="level" value="Beginner"> Beginner
+    <input type="radio" name="level" value="Intermediate"> Intermediate
+    <input type="radio" name="level" value="Advanced"> Advanced
+
+    <label>Comments or Questions:</label>
+    <textarea rows="4" placeholder="Any comments or questions?"></textarea>
+
+    <br>
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+
+</body>
+</html>
